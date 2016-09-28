@@ -1,0 +1,3 @@
+Welcome to the orange_examples wiki!
+
+Orange data mining ( http://orange.biolab.si/ )用のサンプルスクリプト
